@@ -260,7 +260,7 @@ function installDailyTrigger() {
 // Gleiches Muster wie Podboard: Web-App „Jeder“, geschützt durch einen geheimen Schlüssel,
 // den nur der QR-Code aus „Magic-App → Einrichten“ kennt.
 
-const APP_URL = 'https://jenstcg.github.io/pokemon-sammlung/'; // GitHub-Pages-Adresse des Repos
+const APP_URL = 'https://nurjens.github.io/pokemon-sammlung/'; // GitHub-Pages-Adresse des Repos
 const URL_MUSTER = /^https:\/\/script\.google\.com\/(a\/[^/]+\/)?macros\/s\/[\w-]+\/exec$/;
 
 function onOpen() {

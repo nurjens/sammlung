@@ -1,6 +1,6 @@
 # Einrichten
 
-Die App läuft wie Podboard: Sie liegt auf GitHub Pages (https://jenstcg.github.io/pokemon-sammlung/),
+Die App läuft wie Podboard: Sie liegt auf GitHub Pages (https://nurjens.github.io/pokemon-sammlung/),
 lässt sich in Chrome **installieren** und holt die Daten über das Script an deiner Tabelle.
 Verbunden wird per QR-Code. Script-Adresse und Schlüssel stehen nur in der Tabelle und auf deinem Handy.
 
@@ -30,7 +30,7 @@ Von Hand: Inhalt von `Code.gs` komplett in den Editor kopieren. Die alte Datei `
 Jede Nacht automatisch (wird beim ersten „Einrichten“ angelegt). Sofort: Menü **Magic-App → Preise jetzt aktualisieren**.
 
 ## Eigene Bilder
-Bilder in den **Drive-Unterordner des Blatts** legen (z. B. Jens.TCG / Karten Sammlung / Magic).
+Bilder in den **Drive-Unterordner des Blatts** legen (z. B. nur_jens / Karten Sammlung / Magic).
 Der **Dateiname** sagt, welche Karte: `<Set Code> <Nummer>` wie in der Tabelle (z. B. `SLD 2144.jpg`, `NEO 58.png`).
 
 - Endung egal (.jpg, .png, .webp). Eigenes Foil-Foto: `SLD 2144 FOIL.jpg`. Ein eigenes Foto ersetzt auch ein Scryfall-Bild.
