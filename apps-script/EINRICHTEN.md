@@ -1,6 +1,6 @@
 # Einrichten
 
-Die App läuft wie Podboard: Sie liegt auf GitHub Pages (https://nurjens.github.io/pokemon-sammlung/),
+Die App läuft wie Podboard: Sie liegt auf GitHub Pages (https://nurjens.github.io/sammlung/),
 lässt sich in Chrome **installieren** und holt die Daten über das Script an deiner Tabelle.
 Verbunden wird per QR-Code. Script-Adresse und Schlüssel stehen nur in der Tabelle und auf deinem Handy.
 
